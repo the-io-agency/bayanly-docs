@@ -1,6 +1,6 @@
 # Translating your store
 
-Open a section from the app menu (**Products**, **Collections**, **Pages**, **Blog posts**, **Navigation** or **Other content**), pick the language at the top, open an item and fill in the translations next to the original text. Click **Save** to publish them. Translations are saved in Shopify and show on your storefront right away.
+Open a section from the app menu (**Products**, **Collections**, **Pages**, **Blog posts**, **Navigation** or **Other content**), pick the language at the top, open an item and fill in the translations next to the original text. Click **Save** to publish them. Translations are saved in Shopify and show on your storefront right away. To fill fields with AI, use **AI** next to a field or **Translate empty fields with AI** (see [AI translation](ai-translation.md)).
 
 * **Products:** title, description, SEO, URL handle, options and option values, vendor, tags, metafields and images.
 * **Navigation:** menu titles and every menu item, including sub-items.

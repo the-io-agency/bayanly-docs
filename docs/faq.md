@@ -10,7 +10,7 @@ No. Translations are served by Shopify. The app embed only loads on pages in a t
 
 ## Does the app translate automatically?
 
-No. You write or import your own translations, so you stay in control of the wording.
+Yes, with [AI translation](ai-translation.md) from the Starter plan. AI fills the fields you choose, following your glossary and store profile, and never replaces translations you wrote. You can also write or import your own translations.
 
 ## Why isn't a translation showing on my storefront?
 
