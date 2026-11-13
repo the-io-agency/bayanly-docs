@@ -1,6 +1,6 @@
 # Bayanly Help Center
 
-Public help docs for **Bayanly: Store Translation**, published with GitHub Pages:
+Public help docs for **Bayanly: AI Store Translation**, published with GitHub Pages:
 https://the-io-agency.github.io/bayanly-docs/
 
 ## Editing
