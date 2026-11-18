@@ -9,7 +9,7 @@
 
 * **Free:** translate into one language in the editor. A small "Translated by Bayanly" badge is shown on the translated storefront.
 * **Starter:** up to 20 languages, AI translation, glossary, and CSV import and export. No badge.
-* **Growth:** everything in Starter, plus the [AI store assistant](ai-translation.md#ai-store-assistant) and more AI words.
+* **Growth:** everything in Starter, with more AI words.
 * **Pro:** everything in Growth, plus the option to use [your own AI API key](ai-translation.md#your-own-api-key) with no monthly word limit.
 
 Good to know:

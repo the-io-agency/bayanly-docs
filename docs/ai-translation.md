@@ -1,6 +1,6 @@
 # AI translation
 
-AI translates your store the way a native copywriter for your store would: natural and on-brand, not word for word. It follows your [glossary](#glossary) and [store profile](#ai-store-assistant), and keeps HTML, links and `{{ placeholders }}` exactly as they are. If an AI result changes them, it's skipped instead of saved.
+AI translates your store the way a native copywriter for your store would: natural and on-brand, not word for word. It follows your [glossary](#glossary) and keeps HTML, links and `{{ placeholders }}` exactly as they are. If an AI result changes them, it's skipped instead of saved.
 
 AI translation is included from the **Starter** plan. See [Plans & billing](plans-billing.md).
 
@@ -10,12 +10,22 @@ AI translation is included from the **Starter** plan. See [Plans & billing](plan
 2. Click **AI** next to a field to translate just that field, or **Translate empty fields with AI** at the top to fill every empty field.
 3. Review the translations and click **Save**. Nothing is saved until you do.
 
+## Translate selected products or collections
+
+1. Open **Products** or **Collections** in the app menu and choose the language.
+2. Tick the items you want, or click **Select all on this page**.
+3. Click **Translate selected with AI**.
+
+The translation runs in the background like a whole language (below); its progress shows on the **AI translation** page. Only empty fields are filled.
+
 ## Translate a whole language
 
 1. Open **AI translation** in the app menu.
 2. Under **Translate a language with AI**, choose the language and the content to translate.
 3. Optionally tick **Also update outdated translations** to re-translate fields whose original text changed since they were translated.
 4. Click **Translate with AI**.
+
+If every field already has a translation, the app says that nothing needed translating.
 
 The translation runs in the background, so you can leave the page. Each batch is saved as soon as it's done. Click **Stop** at any time; everything translated until then is kept.
 
@@ -37,16 +47,6 @@ Use the glossary for words the AI should treat in a fixed way:
 
 A rule can apply to all languages or just one.
 
-## AI store assistant
-
-On the **Growth** and **Pro** plans, the assistant gets your store ready for translation:
-
-1. On the **AI translation** page, click **Analyze my store**. The assistant reads a sample of your products and collections.
-2. It writes a short description of your store and asks a few questions, such as formal or informal address, which dialect to use, and which names stay in English. The recommended answer is selected for each question.
-3. Change any answers you like, then click **Save answers**.
-
-The description and your answers are sent with every AI translation. Click **Analyze again** after big changes to your store.
-
 ## Your own API key
 
 On the **Pro** plan you can use your own Anthropic API key. Translation then has no monthly word limit, and Anthropic bills your account for what you use.
@@ -58,4 +58,4 @@ The key is checked, stored encrypted and only used to translate your store. Clic
 
 ## Privacy
 
-To translate, the text being translated, your glossary and store profile are sent to Anthropic, which provides the AI model. Customer information is never sent. See the [privacy policy](https://translate-studio-03ie.onrender.com/privacy).
+To translate, the text being translated and your glossary are sent to Anthropic, which provides the AI model. Customer information is never sent. See the [privacy policy](https://translate-studio-03ie.onrender.com/privacy).
