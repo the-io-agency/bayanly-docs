@@ -1,16 +1,16 @@
 # Plans & billing
 
-| Plan | Monthly | Yearly (2 months free) | Languages | AI words per month |
-| --- | --- | --- | --- | --- |
-| Free | $0 | — | 1 | — |
-| Starter | $5 | $50 | 20 | 10,000 |
-| Growth | $17.50 | $175 | 20 | 50,000 |
-| Pro | $39 | $390 | 20 | 100,000, or unlimited with your own API key |
+| Plan | Monthly | Yearly (2 months free) | Languages | AI words per month | Auto-sync |
+| --- | --- | --- | --- | --- | --- |
+| Free | $0 | — | 1 | — | — |
+| Starter | $5 | $50 | 20 | 10,000 | Weekly |
+| Growth | $17.50 | $175 | 20 | 50,000 | Daily |
+| Pro | $39 | $390 | 20 | 100,000, or unlimited with your own API key | Instant for products and collections, daily for the rest |
 
 * **Free:** translate into one language in the editor. A small "Translated by Bayanly" badge is shown on the translated storefront.
-* **Starter:** up to 20 languages, AI translation, glossary, and CSV import and export. No badge.
-* **Growth:** everything in Starter, with more AI words.
-* **Pro:** everything in Growth, plus the option to use [your own AI API key](ai-translation.md#your-own-api-key) with no monthly word limit.
+* **Starter:** up to 20 languages, AI translation, glossary, weekly [auto-sync](auto-sync.md), and CSV import and export. No badge.
+* **Growth:** everything in Starter, with more AI words and daily auto-sync.
+* **Pro:** everything in Growth, plus instant auto-sync for products and collections and the option to use [your own AI API key](ai-translation.md#your-own-api-key) with no monthly word limit.
 
 Good to know:
 

@@ -8,7 +8,7 @@ Open a section from the app menu (**Products**, **Collections**, **Pages**, **Bl
 
 !!! info
 
-    A field marked **outdated** means the original text changed after it was translated. Check the translation and save it again.
+    A field marked **outdated** means the original text changed after it was translated. Check the translation and save it again. With [Auto-sync](auto-sync.md) on, outdated translations made by AI are updated for you.
 
 ## Tracking progress
 

@@ -31,6 +31,8 @@ The translation runs in the background, so you can leave the page. Each batch is
 
 Only fields without a translation are filled (plus outdated ones, if you chose that). Translations you wrote yourself are never replaced.
 
+To keep a language up to date automatically when you change your store, switch on [Auto-sync](auto-sync.md).
+
 !!! tip
     Count your store's words on the **Dashboard** first. The AI translation page then shows about how many words a language needs, and whether you have enough left this month.
 

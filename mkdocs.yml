@@ -8,6 +8,7 @@ nav:
   - Getting started: getting-started.md
   - Translating your store: translating.md
   - AI translation: ai-translation.md
+  - Auto-sync: auto-sync.md
   - Theme content: theme-content.md
   - Custom content: custom-content.md
   - Images per language: images.md
