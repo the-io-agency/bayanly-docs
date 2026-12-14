@@ -6,7 +6,7 @@ AI translation is included from the **Starter** plan. See [Plans & billing](plan
 
 ## Translate one page
 
-1. Open a product, collection, page or any other item in the editor.
+1. Open a product, collection, page or any other item in the editor, or a group on the [Theme content](theme-content.md) page.
 2. Click **AI** next to a field to translate just that field, or **Translate empty fields with AI** at the top to fill every empty field.
 3. Review the translations and click **Save**. Nothing is saved until you do.
 
@@ -28,6 +28,8 @@ The translation runs in the background like a whole language (below); its progre
 If every field already has a translation, the app says that nothing needed translating.
 
 The translation runs in the background, so you can leave the page. Each batch is saved as soon as it's done. Click **Stop** at any time; everything translated until then is kept.
+
+Theme content is translated in your live theme. To prepare an unpublished theme, use the AI buttons on the [Theme content](theme-content.md) page.
 
 Only fields without a translation are filled (plus outdated ones, if you chose that). Translations you wrote yourself are never replaced.
 
