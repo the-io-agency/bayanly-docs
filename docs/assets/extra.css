@@ -1,0 +1,5 @@
+/* Rounded app icon in the header and the mobile menu */
+.md-header__button.md-logo img,
+.md-nav__button.md-logo img {
+  border-radius: 6px;
+}
