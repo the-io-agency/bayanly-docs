@@ -25,4 +25,4 @@ Yes, with [Auto-sync](auto-sync.md): weekly on Starter, daily on Growth, and wit
 
 ## How do I contact support?
 
-Email [hello@theioagency.com](mailto:hello@theioagency.com).
+Email [support@bayanly.app](mailto:support@bayanly.app).

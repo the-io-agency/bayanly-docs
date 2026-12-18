@@ -21,4 +21,4 @@ Good to know:
 
 ## Discounts for education and charity
 
-Email [hello@theioagency.com](mailto:hello@theioagency.com) for a discount code, then enter it on the **Plans** page before choosing your plan.
+Email [support@bayanly.app](mailto:support@bayanly.app) for a discount code, then enter it on the **Plans** page before choosing your plan.

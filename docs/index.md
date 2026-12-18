@@ -4,4 +4,4 @@
 
 New here? Start with [Getting started](getting-started.md).
 
-Questions or need help? Email [hello@theioagency.com](mailto:hello@theioagency.com).
+Questions or need help? Email [support@bayanly.app](mailto:support@bayanly.app).
